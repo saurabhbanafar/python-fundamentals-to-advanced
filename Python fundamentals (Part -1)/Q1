@@ -1,0 +1,12 @@
+# Ask the user to enter their name
+
+# input() takes text input from the user and stores it as a string
+name = input("Enter your name: ")
+
+# Ask the user to enter their age
+# input() always returns a string, so we convert it into an integer using int()
+age = int(input("Enter your age: "))
+
+# Print a greeting message using the entered name and age
+# Commas automatically add spaces between values in print()
+print("Hello", name + ", you are", age, "years old")
